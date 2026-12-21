@@ -1,0 +1,17 @@
+{
+  "name": "Fang & Ledger",
+  "short_name": "Fang & Ledger",
+  "description": "POV: your new boss is a vampire, and you just found your own name in his ledger.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#100c10",
+  "theme_color": "#100c10",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
